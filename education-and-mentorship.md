@@ -4,15 +4,16 @@
 
 **Grand Strand SCORE: Chapter 318**
 SCORE is a nonprofit network of volunteer business mentors. Grand Strand Chapter 318 provides free, confidential mentoring to small business owners in the Myrtle Beach area. Services include one-on-one mentoring, workshops, and online resources.
-- Address: 605 10th Ave. N., Myrtle Beach, SC 29577
+- Address: 3751 Robert M Grissom Parkway, Myrtle Beach, SC 29577
 - Phone: (843) 918-1079
-- Website: [score.org/chapter/grand-strand-sc](https://www.score.org/chapter/grand-strand-sc)
+- Website: [score.org/sc/grand-strand](https://www.score.org/sc/grand-strand/)
 
 **Myrtle Beach Area Small Business Development Center (SBDC) at Coastal Carolina University**
 Provides confidential one-on-one consulting for businesses in Horry and Georgetown counties. Free management and technical support to help businesses start, grow, or stabilize. Appointment required.
 - Website: [coastal.edu/sbdc](https://www.coastal.edu/sbdc)
 - Email: MBAreaSBDC@coastal.edu
-- Schedule: [sc.ecenterdirect.com](https://sc.ecenterdirect.com)
+- Phone: (843) 349-4010
+- Schedule: [scsbdc.com/locations](https://www.scsbdc.com/locations)
 
 ---
 
@@ -22,11 +23,6 @@ Provides confidential one-on-one consulting for businesses in Horry and Georgeto
 Partners local businesses with dedicated student teams for customized, results-driven projects. A low-cost way to get research, marketing, or operational support from CCU students.
 - Website: [coastal.edu/cobe](https://www.coastal.edu/cobe)
 
-**Conway Innovation Center**
-A business incubator and resource center supporting entrepreneurs and small businesses in the Conway area.
-- Address: 1119 Third Avenue, Conway, SC 29526
-- Phone: (843) 488-2783
-- Email: Innovate@CICInnovation.com
 
 ---
 
@@ -37,12 +33,12 @@ Free seminars and workshops offered by the Myrtle Beach Area Chamber of Commerce
 - Access through MBACC membership: [myrtlebeachareachamber.com](https://myrtlebeachareachamber.com)
 
 **Leadership Grand Strand**
-A 9-month leadership development program hosted by MBACC. Accepts 30 participants per year. Meets monthly for team projects and community engagement. Good for business owners who want to build local influence and connections.
-- Access through MBACC membership.
+A 10-month leadership development program hosted by MBACC. Accepts up to 34 participants per year. Meets monthly for team projects and community engagement. Good for business owners who want to build local influence and connections.
+- Website: [myrtlebeachareachamber.com/improve/leadership-grand-strand](https://myrtlebeachareachamber.com/improve/leadership-grand-strand/)
 
-**SBA Learning Center**
+**SBA Learning Platform**
 Free online courses from the U.S. Small Business Administration covering business planning, financing, marketing, and more.
-- Website: [sba.gov/learning-center](https://www.sba.gov/learning-center)
+- Website: [learning.sba.gov](https://learning.sba.gov/)
 
 ---
 

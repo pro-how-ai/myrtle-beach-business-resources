@@ -3,12 +3,12 @@
 ## Local & Regional Loan Programs
 
 **Waccamaw Regional Council of Governments: Revolving Loan Fund**
-A low-interest loan program available to businesses and industries within the three-county Waccamaw Region (Horry, Georgetown, and Brunswick counties). Good option for businesses that may not qualify for traditional bank financing.
+A low-interest loan program available to businesses and industries within the three-county Waccamaw Region (Horry, Georgetown, and Williamsburg counties). Good option for businesses that may not qualify for traditional bank financing. Contact WRCOG to confirm availability.
 - Website: [wrcog.org](https://www.wrcog.org)
 
-**Horry County State Credit Union**
-Local credit union serving Horry County residents and businesses. Worth contacting for small business lending options as an alternative to larger banks.
-- Website: [hccu.org](https://www.hccu.org)
+**Carolina Trust Federal Credit Union**
+Local credit union serving people who live, work, worship, volunteer, or attend school in Horry, Georgetown, Marion, Williamsburg, or southern Florence County. Offers business loans and is worth contacting as an alternative to larger banks.
+- Website: [carolinatrust.org](https://www.carolinatrust.org)
 
 ---
 
@@ -16,15 +16,15 @@ Local credit union serving Horry County residents and businesses. Worth contacti
 
 **SBA 7(a) Loans**
 The SBA's primary loan program. Can be used for working capital, equipment, real estate, and business acquisition. Loans are made by approved lenders with an SBA guarantee.
-- Website: [sba.gov/funding-programs/loans/7a-loans](https://www.sba.gov/funding-programs/loans/7a-loans)
+- Website: [sba.gov/loans/7a-loans](https://www.sba.gov/loans/7a-loans/)
 
 **SBA Microloans**
 Loans up to $50,000 for small businesses and nonprofits. Often more accessible than traditional bank loans. Typically used for working capital, inventory, supplies, or equipment.
-- Website: [sba.gov/funding-programs/loans/microloans](https://www.sba.gov/funding-programs/loans/microloans)
+- Website: [sba.gov/loans/microloans](https://www.sba.gov/loans/microloans/)
 
 **SBA Lender Match**
 A free online tool that connects small businesses with SBA-approved lenders in their area. Takes about 2 minutes to submit a request.
-- Website: [lendermatch.sba.gov](https://lendermatch.sba.gov)
+- Website: [sba.gov/loans/lender-match](https://www.sba.gov/loans/lender-match/)
 
 ---
 
@@ -40,7 +40,7 @@ The central database for all U.S. federal grant opportunities. Search, register,
 
 **South Carolina Department of Commerce: Business Incentives**
 State-level incentives for businesses locating or expanding in South Carolina, including job tax credits, property tax exemptions, and industry-specific programs.
-- Website: [sccommerce.com/business-services/incentives](https://www.sccommerce.com/business-services/incentives)
+- Website: [sccommerce.com/incentives-grants/incentives](https://www.sccommerce.com/incentives-grants/incentives)
 
 ---
 
@@ -48,11 +48,11 @@ State-level incentives for businesses locating or expanding in South Carolina, i
 
 **City of Myrtle Beach Purchasing Division**
 Encourages participation from local, small, minority, veteran-owned, and women-owned businesses for city contracts.
-- Website: [cityofmyrtlebeach.com/purchasing](https://www.cityofmyrtlebeach.com/departments/finance/purchasing/)
+- Website: [cityofmyrtlebeach.com/purchasing](https://www.cityofmyrtlebeach.com/departments/purchasing_division.php)
 
 **Horry County Government Bid Opportunities**
-Join the South Carolina Purchasing Group to expand your business with local government contracts throughout South Carolina.
-- Website: [horrycounty.org](https://www.horrycounty.org)
+Bid opportunities and vendor information for Horry County Government contracts.
+- Website: [horrycountysc.gov/departments/procurement](https://www.horrycountysc.gov/departments/procurement/)
 
 **SC SBDC: Government Contracting**
 The SC Small Business Development Center helps businesses find and compete for government contracts, including 8(a), WOSB, and DBE certifications.
@@ -72,7 +72,7 @@ The largest certifier of women-owned businesses in the U.S. Certification opens 
 
 **SC Division of Small and Minority Business Contracting and Certification**
 Connects minority- and women-owned small businesses to state contracting and procurement opportunities.
-- Website: [procurement.sc.gov/certification](https://www.procurement.sc.gov/certification)
+- Website: [advance.sc.gov/small-businesses](https://advance.sc.gov/small-businesses)
 
 ---
 

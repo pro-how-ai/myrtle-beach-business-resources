@@ -12,11 +12,11 @@ The official SC portal for registering a business, filing permits, and understan
 
 **SC Secretary of State: Business Filings**
 Register your LLC, corporation, or other business entity with the state of South Carolina.
-- Website: [sos.sc.gov/business-filings](https://www.sos.sc.gov/business-filings)
+- Website: [sos.sc.gov/online-filings/business-entities](https://sos.sc.gov/online-filings/business-entities)
 
 **IRS: Employer Identification Number (EIN)**
 Free and required for most business structures. Apply online in minutes.
-- Website: [irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online](https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online)
+- Website: [irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number)
 
 ---
 
@@ -24,12 +24,12 @@ Free and required for most business structures. Apply online in minutes.
 
 **City of Myrtle Beach Business License**
 Required if your business operates within the City of Myrtle Beach limits. Renewed annually.
-- Website: [cityofmyrtlebeach.com/business-license](https://www.cityofmyrtlebeach.com/departments/finance/business-license/)
-- Phone: (843) 918-1000
+- Website: [cityofmyrtlebeach.com/business-license](https://www.cityofmyrtlebeach.com/departments/business_license_division.php)
+- Phone: (843) 918-1200
 
 **Horry County Business License**
 Required for businesses operating in unincorporated Horry County (areas outside city limits).
-- Website: [horrycounty.org](https://www.horrycounty.org)
+- Website: [horrycountysc.gov/departments/treasurer/business-license](https://www.horrycountysc.gov/departments/treasurer/business-license/)
 - Note: Some municipalities within Horry County have their own license requirements in addition to the county license.
 
 **North Myrtle Beach Business License**
@@ -48,17 +48,21 @@ Handles professional and occupational licensing in South Carolina (contractors, 
 Handles state sales tax permits, withholding, and other tax registrations.
 - Website: [dor.sc.gov](https://www.dor.sc.gov)
 
-**SC Department of Health and Environmental Control (DHEC)**
-Required permits for food service, healthcare, environmental, and certain other industries.
-- Website: [scdhec.gov](https://www.scdhec.gov)
+**SC Department of Public Health (DPH)**
+Permits for food service, health care, and certain other industries. Took over these programs when DHEC was split on July 1, 2024.
+- Website: [dph.sc.gov](https://dph.sc.gov)
+
+**SC Department of Environmental Services (SCDES)**
+Environmental permits (air, water, land, and waste). Took over these programs when DHEC was split on July 1, 2024.
+- Website: [des.sc.gov](https://des.sc.gov)
 
 ---
 
 ## Helpful Starting Guides
 
-**SBA: Ten Steps to Start Your Business**
+**SBA Business Guide**
 A plain-language walkthrough of the legal and operational steps to launch a business.
-- Website: [sba.gov/business-guide/10-steps-start-your-business](https://www.sba.gov/business-guide/10-steps-start-your-business)
+- Website: [sba.gov/counseling](https://www.sba.gov/counseling/#business-guide)
 
 **MBACC Business Development Guide**
 Local guidance specific to starting a business in the Myrtle Beach area, including which agencies to contact.

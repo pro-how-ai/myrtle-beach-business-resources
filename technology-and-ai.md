@@ -30,9 +30,9 @@ Myrtle Beach-based web design and marketing agency. Specializes in WordPress dev
 The Myrtle Beach Area Chamber of Commerce periodically hosts technology-focused workshops for members, covering tools, digital marketing, and software.
 - Access through MBACC membership: [myrtlebeachareachamber.com](https://myrtlebeachareachamber.com)
 
-**SBA Learning Center: Technology Resources**
+**SBA Learning Platform: Technology Resources**
 Free online courses from the SBA covering digital tools, e-commerce, cybersecurity basics, and online marketing for small businesses.
-- Website: [sba.gov/learning-center](https://www.sba.gov/learning-center)
+- Website: [learning.sba.gov](https://learning.sba.gov/)
 
 **eMYRge at the HTC Aspire Hub**
 Myrtle Beach's entrepreneur and innovation hub. Hosts events, workshops, and provides a community space for tech-forward business owners and startups.

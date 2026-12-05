@@ -7,9 +7,9 @@ The primary chamber for the Grand Strand. Over 2,200 member businesses, 80% of w
 - Website: [myrtlebeachareachamber.com](https://myrtlebeachareachamber.com)
 - Small business resources page: [myrtlebeachareachamber.com/improve/resource-center/small-business-resources/](https://myrtlebeachareachamber.com/improve/resource-center/small-business-resources/)
 
-**North Myrtle Beach Chamber of Commerce**
+**North Myrtle Beach Chamber of Commerce (Destination North Myrtle Beach)**
 Serves businesses in the North Myrtle Beach area including Cherry Grove, Ocean Drive, Crescent Beach, and Windy Hill.
-- Website: [northmyrtlebeachchamber.com](https://www.northmyrtlebeachchamber.com)
+- Website: [explorenorthmyrtlebeach.com/chamber](https://www.explorenorthmyrtlebeach.com/chamber/)
 
 **Little River Chamber of Commerce**
 Community chamber serving the Little River area with networking, business resources, and referrals.
@@ -17,7 +17,7 @@ Community chamber serving the Little River area with networking, business resour
 
 **Conway Area Chamber of Commerce**
 Serves businesses in Conway and the surrounding Horry County inland communities.
-- Website: [conwayscprospers.org](https://www.conwayscprospers.org)
+- Website: [conwayscchamber.com](https://conwayscchamber.com)
 
 ---
 
@@ -25,7 +25,7 @@ Serves businesses in Conway and the surrounding Horry County inland communities.
 
 **Myrtle Beach Regional Economic Development Corporation (MBREDC)**
 Leads Horry County's efforts to attract, grow, and retain businesses. Primary contact for businesses looking to relocate or expand in the region.
-- Address: 2050 U.S. 501 East, Building 900, Conway, SC 29526
+- Address: 2431 Hwy 501 East, Conway, SC 29526
 - Phone: (843) 347-4604 | (800) 844-4983
 - Email: info@mbredc.org
 - Website: [mbredc.org](https://www.mbredc.org)
@@ -52,8 +52,8 @@ Federal SBA office serving South Carolina. Provides loans, grants, training, and
 - Phone: (803) 765-5377
 - Website: [sba.gov](https://www.sba.gov)
 
-**SC Chamber of Commerce**
-The statewide voice of business in South Carolina. Advocacy, policy, and connections across the state.
+**South Carolina Manufacturers and Commerce (formerly the SC Chamber of Commerce)**
+The statewide voice of business in South Carolina, formed when the SC Chamber of Commerce and the SC Manufacturers Alliance merged on January 1, 2026. Advocacy, policy, and connections across the state.
 - Website: [scchamber.net](https://www.scchamber.net)
 
 ---

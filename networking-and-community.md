@@ -13,7 +13,7 @@ Myrtle Beach's primary coworking space and entrepreneur hub, located in the Arts
 
 **Grand Strand SCORE: Workshops & Events**
 In addition to mentoring, SCORE Grand Strand hosts workshops, networking events, and educational sessions for local business owners.
-- Website: [score.org/chapter/grand-strand-sc](https://www.score.org/chapter/grand-strand-sc)
+- Website: [score.org/sc/grand-strand](https://www.score.org/sc/grand-strand/)
 
 **Partnership Grand Strand: BIG Mixer**
 A quarterly networking event for local small business owners, organized in partnership with SCORE and other local groups. Focused on peer connection and community.
@@ -37,7 +37,7 @@ A free, beginner-friendly community for small business owners and entrepreneurs 
 
 **Grand Strand Young Professionals (GSYP)**
 Connected to MBACC, GSYP provides social networking, professional development, and community engagement for young professionals in and around the Grand Strand.
-- Website: [myrtlebeachareachamber.com/connect/young-professionals](https://myrtlebeachareachamber.com/connect/young-professionals/)
+- Website: [myrtlebeachareachamber.com/improve/grand-strand-young-professionals](https://myrtlebeachareachamber.com/improve/grand-strand-young-professionals/)
 
 **gsSCENE**
 Works to provide constructive social networking, professional development, and community engagement to young professionals in the Grand Strand area.
@@ -57,7 +57,7 @@ An affinity group for small businesses (50 employees or fewer) that support Unit
 
 **Myrtle Beach Area Hospitality Association**
 Trade organization representing lodging, restaurants, golf, entertainment, attractions, and hospitality services members along the Grand Strand.
-- Website: [mbaha.org](https://www.mbaha.org)
+- Website: [mbhospitality.org](https://mbhospitality.org)
 
 ---
 

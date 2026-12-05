@@ -25,7 +25,7 @@ This list exists because finding local business resources in the area is harder 
 
 Resources are verified periodically. If you find a broken link or know of a resource that should be added, open an issue or submit a pull request.
 
-Last reviewed: April 2026
+Last reviewed: December 2026
 
 ---
 
