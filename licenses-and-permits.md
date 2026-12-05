@@ -1,6 +1,6 @@
 # Licenses, Permits & Registration
 
-Starting or operating a business in the Myrtle Beach area involves multiple layers of licensing — state, county, and city. There is no single business license that covers everything. Use this section to make sure you're not missing anything.
+Starting or operating a business in the Myrtle Beach area involves multiple layers of licensing: state, county, and city. There is no single business license that covers everything. Use this section to make sure you're not missing anything.
 
 ---
 
@@ -10,11 +10,11 @@ Starting or operating a business in the Myrtle Beach area involves multiple laye
 The official SC portal for registering a business, filing permits, and understanding state requirements. Start here if you're forming a new business entity.
 - Website: [sc.gov/business](https://www.sc.gov/business)
 
-**SC Secretary of State — Business Filings**
+**SC Secretary of State: Business Filings**
 Register your LLC, corporation, or other business entity with the state of South Carolina.
 - Website: [sos.sc.gov/business-filings](https://www.sos.sc.gov/business-filings)
 
-**IRS — Employer Identification Number (EIN)**
+**IRS: Employer Identification Number (EIN)**
 Free and required for most business structures. Apply online in minutes.
 - Website: [irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online](https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online)
 
@@ -56,7 +56,7 @@ Required permits for food service, healthcare, environmental, and certain other 
 
 ## Helpful Starting Guides
 
-**SBA — Ten Steps to Start Your Business**
+**SBA: Ten Steps to Start Your Business**
 A plain-language walkthrough of the legal and operational steps to launch a business.
 - Website: [sba.gov/business-guide/10-steps-start-your-business](https://www.sba.gov/business-guide/10-steps-start-your-business)
 

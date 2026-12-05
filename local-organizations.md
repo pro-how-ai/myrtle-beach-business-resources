@@ -46,7 +46,7 @@ Regional nonprofit economic development organization serving nine counties in no
 The official SC business web portal. Helps new and existing businesses understand permits, licenses, registrations, and taxes.
 - Website: [sc.gov/business](https://www.sc.gov/business)
 
-**U.S. Small Business Administration — South Carolina District Office**
+**U.S. Small Business Administration: South Carolina District Office**
 Federal SBA office serving South Carolina. Provides loans, grants, training, and government contracting support.
 - Address: 1835 Assembly Street, Suite 1425, Columbia, SC 29201
 - Phone: (803) 765-5377

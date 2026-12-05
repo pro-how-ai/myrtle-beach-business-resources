@@ -2,7 +2,7 @@
 
 ## Free & Low-Cost Business Consulting
 
-**Grand Strand SCORE — Chapter 318**
+**Grand Strand SCORE: Chapter 318**
 SCORE is a nonprofit network of volunteer business mentors. Grand Strand Chapter 318 provides free, confidential mentoring to small business owners in the Myrtle Beach area. Services include one-on-one mentoring, workshops, and online resources.
 - Address: 605 10th Ave. N., Myrtle Beach, SC 29577
 - Phone: (843) 918-1079
@@ -18,7 +18,7 @@ Provides confidential one-on-one consulting for businesses in Horry and Georgeto
 
 ## University Resources
 
-**Coastal Carolina University — Community and Business Engagement (CoBE) Institute**
+**Coastal Carolina University: Community and Business Engagement (CoBE) Institute**
 Partners local businesses with dedicated student teams for customized, results-driven projects. A low-cost way to get research, marketing, or operational support from CCU students.
 - Website: [coastal.edu/cobe](https://www.coastal.edu/cobe)
 

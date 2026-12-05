@@ -4,7 +4,7 @@ A curated, maintained directory of resources for small business owners in the My
 
 This list exists because finding local business resources in the area is harder than it should be. Information is scattered across city, county, state, and federal websites. This repo pulls it into one place and keeps it current.
 
-**Maintained by [Pro-How](https://pro-how.com) — AI training, strategy, and automation for small business owners based in Myrtle Beach, SC.**
+**Maintained by [Pro-How AI](https://pro-how.com): AI training, strategy, and automation for small business owners based in Myrtle Beach, SC.**
 
 ---
 
@@ -29,13 +29,21 @@ Last reviewed: April 2026
 
 ---
 
-## About Pro-How
+## License
 
-Pro-How is an AI training, strategy, and automation company founded in 2016 and based in Myrtle Beach, South Carolina. We help small business owners and entrepreneurs put AI to practical use — without technical overwhelm.
+Free to use and adapt under [CC BY 4.0](./LICENSE). Please credit Pro-How AI ([pro-how.com](https://pro-how.com)).
+Copyright © 2026 Better The World, LLC.
+
+---
+
+## About Pro-How AI
+
+Pro-How AI is an AI training, strategy, automation, and governance company that helps small business owners and entrepreneurs put AI to practical use, without technical overwhelm. Based in Myrtle Beach, South Carolina, we work with clients online nationwide and in person in the Myrtle Beach area. Founded in 2016 to teach practical technology skills, we now focus on AI.
 
 - **Website:** [pro-how.com](https://pro-how.com)
-- **AI training:** [AI Hero Mini Challenge](https://pro-how.com/ai-hero-mini-challenge/)
-- **Ongoing community:** [Pro-How AI Club](https://pro-how.com/ai-club/)
-- **Done-for-you automation:** [AI Phone and Booking Agent](https://pro-how.com/ai-phone-and-booking-agent/)
+- **Free AI consultation:** [Book a free consultation](https://cal.com/rdytogokev/free-ai-consultation-meeting)
+- **Done-for-you automation:** [AI Phone and Booking Agent](https://pro-how.com/ai-phone-and-booking-agent/) · [CRM Setup and AI Integration](https://pro-how.com/crm-setup-and-ai-integration/)
+- **AI use policy:** [Business AI Policy Builder](https://pro-how.com/business-ai-policy-builder/)
+- **More free kits:** [Small business AI resources on GitHub](https://pro-how.com/resources/small-business-ai-resources-on-github/)
 
-*Pro-How is a service of Better The World, LLC.*
+*Pro-How AI is a service of Better The World, LLC.*

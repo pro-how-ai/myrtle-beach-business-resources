@@ -2,7 +2,7 @@
 
 ## Local & Regional Loan Programs
 
-**Waccamaw Regional Council of Governments — Revolving Loan Fund**
+**Waccamaw Regional Council of Governments: Revolving Loan Fund**
 A low-interest loan program available to businesses and industries within the three-county Waccamaw Region (Horry, Georgetown, and Brunswick counties). Good option for businesses that may not qualify for traditional bank financing.
 - Website: [wrcog.org](https://www.wrcog.org)
 
@@ -38,7 +38,7 @@ Federal grants for small businesses engaged in scientific research and developme
 The central database for all U.S. federal grant opportunities. Search, register, and apply for federal grants.
 - Website: [grants.gov](https://www.grants.gov)
 
-**South Carolina Department of Commerce — Business Incentives**
+**South Carolina Department of Commerce: Business Incentives**
 State-level incentives for businesses locating or expanding in South Carolina, including job tax credits, property tax exemptions, and industry-specific programs.
 - Website: [sccommerce.com/business-services/incentives](https://www.sccommerce.com/business-services/incentives)
 
@@ -54,7 +54,7 @@ Encourages participation from local, small, minority, veteran-owned, and women-o
 Join the South Carolina Purchasing Group to expand your business with local government contracts throughout South Carolina.
 - Website: [horrycounty.org](https://www.horrycounty.org)
 
-**SC SBDC — Government Contracting**
+**SC SBDC: Government Contracting**
 The SC Small Business Development Center helps businesses find and compete for government contracts, including 8(a), WOSB, and DBE certifications.
 - Website: [scsbdc.com](https://www.scsbdc.com)
 

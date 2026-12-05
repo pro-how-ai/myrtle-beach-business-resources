@@ -11,24 +11,24 @@ Myrtle Beach's primary coworking space and entrepreneur hub, located in the Arts
 
 ## Networking Groups
 
-**Grand Strand SCORE — Workshops & Events**
+**Grand Strand SCORE: Workshops & Events**
 In addition to mentoring, SCORE Grand Strand hosts workshops, networking events, and educational sessions for local business owners.
 - Website: [score.org/chapter/grand-strand-sc](https://www.score.org/chapter/grand-strand-sc)
 
-**Partnership Grand Strand — BIG Mixer**
+**Partnership Grand Strand: BIG Mixer**
 A quarterly networking event for local small business owners, organized in partnership with SCORE and other local groups. Focused on peer connection and community.
 - Website: [partnershipgrandstrand.com](https://www.partnershipgrandstrand.com)
 
 **Grand Strand Professionals**
-A referral-based local networking group. One person per profession allowed — join early to claim your category.
+A referral-based local networking group. One person per profession allowed: join early to claim your category.
 - Search on Facebook: Grand Strand Professionals
 
-**Myrtle Beach Area Chamber of Commerce — Events**
+**Myrtle Beach Area Chamber of Commerce: Events**
 MBACC hosts 400+ events per year including ribbon cuttings, business after hours, mixers, and professional development seminars.
 - Website: [myrtlebeachareachamber.com/events](https://myrtlebeachareachamber.com/events)
 
 **Myrtle Beach WordPress Meetup**
-A free, beginner-friendly community for small business owners and entrepreneurs who want to build, manage, and grow their websites — and use AI tools to do it smarter. Co-organized by Pro-How.
+A free, beginner-friendly community for small business owners and entrepreneurs who want to build, manage, and grow their websites, and use AI tools to do it smarter. Co-organized by Pro-How AI founder Kevin Young.
 - Website: [pro-how.com/myrtle-beach-wordpress-meetup](https://pro-how.com/myrtle-beach-wordpress-meetup/)
 
 ---
@@ -47,7 +47,7 @@ Works to provide constructive social networking, professional development, and c
 
 ## Community Giving
 
-**United Way of Horry County — Small Business 365 (SB365)**
+**United Way of Horry County: Small Business 365 (SB365)**
 An affinity group for small businesses (50 employees or fewer) that support United Way of Horry County. For an annual gift of $365, members receive public recognition, networking opportunities, and the ability to demonstrate community commitment to customers.
 - Website: [unitedwayhorry.org/small-business-365](https://unitedwayhorry.org/small-business-365/)
 
